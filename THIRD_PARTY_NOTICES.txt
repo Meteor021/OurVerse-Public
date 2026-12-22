@@ -1,0 +1,6 @@
+OurVerse · Source distribution only. Install dependencies separately.
+Windows x64 runtime: CPython 3.13.13 (PSF License, runtime/LICENSE.txt).
+Pillow 12.3.0 (HPND; license and bundled dependency notices in libs/pillow-12.3.0.dist-info/licenses).
+pillow-heif 1.1.1 (BSD; native dependency notices in libs/pillow_heif-1.1.1.dist-info/licenses).
+tzdata 2026.2 (Apache-2.0 / BSD; libs/tzdata-2026.2.dist-info/licenses).
+Offline map data in ourverse/web/geo.js includes Natural Earth geometry (ne_110m_land).

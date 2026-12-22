@@ -1,0 +1,23 @@
+# Reference only: replace PUBLIC_IP and verify paths and service user.
+[Unit]
+Description=OurVerse private memory application
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ourverse
+Group=ourverse
+WorkingDirectory=/srv/ourverse/app
+ExecStart=/srv/ourverse/venv/bin/python -m ourverse.cloud --root /srv/ourverse/user-data --origin https://PUBLIC_IP --port 8765 --mode live
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/srv/ourverse/user-data
+
+[Install]
+WantedBy=multi-user.target

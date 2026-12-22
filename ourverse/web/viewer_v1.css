@@ -1,0 +1,11 @@
+.v1-filters{display:flex;gap:12px;flex-wrap:wrap;padding:12px 0;align-items:flex-end}.v1-filters label{color:#b8cad8;font-size:11px;display:grid;gap:6px;flex:1;min-width:150px}.v1-filters select{background:#102134;border:1px solid #496176;color:#d7e4ed;border-radius:7px;padding:9px;max-width:100%}.v1-filters .meta{flex-basis:100%;font-size:11px}.v1-story-note{padding:18px 23px;margin:20px 0;border-left:1px solid #e4c78d66;background:#11202b80;border-radius:0 8px 8px 0}.v1-story-note p{font-size:16px;line-height:1.9;margin-top:12px;overflow-wrap:anywhere}.photo-grid figure{margin:0;min-width:0}.photo-grid figcaption{font-size:12px;line-height:1.7;color:#b9c9d5;margin:10px 3px 22px;overflow-wrap:anywhere}.v1-inline-link{color:#e4c78d;text-decoration:underline;text-underline-offset:4px}.v1-milestones{margin:18px 0;display:flex;gap:10px;flex-wrap:wrap}.v1-stop-route{margin:27px 0;display:flex;flex-wrap:wrap;gap:13px}.v1-stop-route div{position:relative;min-width:135px;display:grid;gap:5px;border:1px solid #3a5163;border-radius:9px;padding:16px 22px;background:#102134}.v1-stop-route span{font-size:11px;color:#e4c78d}.v1-stop-route small{color:#9eb2c3}.v1-demo-badge{position:fixed;z-index:45;left:16px;bottom:17px;max-width:calc(100vw - 120px);background:#332923ec;border:1px solid #d9b78377;color:#e9d6b2;font-size:10px;padding:7px 11px;border-radius:7px}.memory-body .meta{margin-left:10px}button:disabled{cursor:default;opacity:.4}.city-dock img[src='/placeholder.svg']{opacity:.55}.memory-title{overflow-wrap:anywhere}.v1-story-note .meta{margin-left:0}
+
+.photo-grid figcaption small{display:block;margin-top:4px}
+
+/* A large library scrolls inside the location shelf, never the globe surface. */
+.world-universe{overflow:clip}
+.world-universe .city-dock{right:calc(4vw + 295px);max-width:calc(100% - 8vw - 295px);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#e4c78d66 #0c1824;padding:8px 0 10px;scroll-padding-inline:4px}
+.world-universe .city-tile{flex:0 0 180px;min-width:0}
+.world-universe .city-tile .tile-row{gap:5px;overflow-wrap:anywhere}
+.world-universe .city-tile small{flex-shrink:0}
+@media(max-width:760px){.world-universe .city-dock{right:22px;max-width:calc(100% - 44px)}.world-universe .city-tile{flex-basis:150px}}
