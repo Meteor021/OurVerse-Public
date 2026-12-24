@@ -4,7 +4,7 @@
 
 ## 产品宣传视频
 
-[![点击观看 OurVerse 宣传视频（60 秒）](docs/media/ourverse-promo-cover.jpg)](https://github.com/user-attachments/assets/8d74cdf2-5d17-4c13-b9a0-30758d75f8e1 "播放 OurVerse 宣传视频")
+[![点击观看 OurVerse 宣传视频（60 秒）](docs/media/ourverse-promo-cover.jpg)](https://github.com/user-attachments/assets/a8f9e723-4f80-417f-94d1-f72b65b3e1fe "播放 OurVerse 宣传视频")
 
 ## 本地启动
 
