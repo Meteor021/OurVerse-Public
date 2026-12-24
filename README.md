@@ -2,6 +2,10 @@
 
 把一次旅行、几张照片或一段日常写进同一个相册。在地图上按地点找回记忆，沿时间光轨回看往事，或旋转三维心形星图，点开一颗星读它背后的故事。
 
+## 产品宣传视频
+
+[查看宣传视频发布页（60 秒）](https://github.com/Meteor021/OurVerse-Public/releases/tag/promo-2026-12-24) · [下载原画质 MP4（38 MB）](https://github.com/Meteor021/OurVerse-Public/releases/download/promo-2026-12-24/OurVerse-Promo.mp4)
+
 ## 本地启动
 
 建议使用 Python 3.12 或 3.13。在仓库根目录创建并激活虚拟环境。
