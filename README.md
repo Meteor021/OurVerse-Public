@@ -4,7 +4,7 @@
 
 ## 产品宣传视频
 
-[查看宣传视频发布页（60 秒）](https://github.com/Meteor021/OurVerse-Public/releases/tag/promo-2026-12-24) · [下载原画质 MP4（38 MB）](https://github.com/Meteor021/OurVerse-Public/releases/download/promo-2026-12-24/OurVerse-Promo.mp4)
+[![点击观看 OurVerse 宣传视频（60 秒）](docs/media/ourverse-promo-cover.jpg)](https://github.com/user-attachments/assets/8d74cdf2-5d17-4c13-b9a0-30758d75f8e1 "播放 OurVerse 宣传视频")
 
 ## 本地启动
 
